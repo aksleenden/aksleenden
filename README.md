@@ -1,6 +1,6 @@
-# 👋 Hi there, I'm [Your Name]
+# 👋 Hi there, I'm Ibrohim Q.
 
-🎓 ICT 4th-year student @ **University of Turin in Tashkent**  
+🎓 ICT 4th-year student  **University of Turin in Tashkent**  
 💻 Front-end developer | ⚙️ Competitive programmer | 🔌 Microcontroller enthusiast
 
 ---
